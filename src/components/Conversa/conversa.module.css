@@ -1,0 +1,60 @@
+
+.conversa{
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+    /* border-bottom: 1px solid rgb(24, 24, 24); */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    gap: 10px;
+    padding: 5px;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+
+.conversa img{
+    background-color: rgb(90, 123, 189);
+    height: 30px;
+    padding: 5px;
+    border-radius: 50%;
+}
+
+
+.conversa span{
+    position: absolute;
+    background-color: red;
+    top: 0px;
+    right: 0px;
+}
+
+.boxTexto{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: flex-start;
+    flex: 0;
+    width: 100%;
+    max-width: 100%;
+    text-overflow: ellipsis;
+}
+
+.mensagem{
+    text-wrap: nowrap;
+    /* background-color: red; */
+    text-overflow: ellipsis;
+    max-width: 200px;
+    overflow: hidden;
+}
+
+.nome{
+    /* background-color: rgb(78, 50, 50); */
+    flex: 0;
+    width: fit-content;
+    font-weight: bold;
+
+}
+

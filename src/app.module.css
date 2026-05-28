@@ -1,0 +1,97 @@
+
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: 'aptos', sans-serif;
+}
+
+.app{
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  /* overflow: hidden; */
+}
+
+.header{
+  background-color: rgb(25, 137, 189);
+
+  padding: 10px;
+}
+
+.main{
+  display: flex;
+  flex: 1;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.caixaEntrada{
+  width: 30%;
+  background-color: rgb(212, 212, 212);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 5px;
+    padding: 5px;
+    
+}
+
+.containerConversa{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.headerConversa{
+  background-color: rgb(25, 137, 189);
+;
+  /* padding: 10px; */
+}
+
+.boxConversa{
+  padding: 10px;
+  background-color: azure;
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  /* align-items: flex-end; */
+  gap: 5px;
+  transition: 1s;
+}
+
+
+.boxInput{
+  background-color: rgb(25, 137, 189);
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.input{
+  border-radius: 30px;
+  border: 0px;
+  font-size: 16px;
+  padding: 5px 10px;
+  flex: 1;
+  outline: none;
+  resize: none;
+}
+
+.boxInput button{
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  border: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.boxInput button img{
+  height: 15px;
+  /* background-color: red; */
+}
